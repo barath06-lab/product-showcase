@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Barath Kumar e-Shop</h1>
+    <nav>
+      <button class="filter-btn" data-category="all">All</button>
+      <button class="filter-btn" data-category="clothing">Clothing</button>
+      <button class="filter-btn" data-category="electronics">Electronics</button>
+      <button class="filter-btn" data-category="accessories">Accessories</button>
+    </nav>
+    <div class="cart">
+      🛒 Items: <span id="cartCount">0</span> | Total: ₹<span id="cartTotal">0</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="product-grid">
+      <!-- Products -->
+      <div class="product-card" data-category="clothing" data-price="800">
+        <img src="images/cloth.jpg" alt="Cloth">
+        <h3>Cloth</h3>
+        <p>₹800</p>
+        <button class="view-btn">View</button>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="electronics" data-price="1200">
+        <img src="images/earphone.jpg" alt="Earphone">
+        <h3>Earphone</h3>
+        <p>₹1200</p>
+        <button class="view-btn">View</button>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="accessories" data-price="2500">
+        <img src="images/watch.jpg" alt="Watch">
+        <h3>Watch</h3>
+        <p>₹2500</p>
+        <button class="view-btn">View</button>
+        <button class="cart-btn">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImg" src="" alt="">
+      <h2 id="modalTitle"></h2>
+      <p id="modalPrice"></p>
+      <p>Lorem ipsum description for the product.</p>
+    </div>
+  </div>
+
+  <!-- Customer Enquiry Form -->
+  <section class="enquiry">
+    <h2>Customer Enquiry Form</h2>
+    <form id="enquiryForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formResponse"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
